@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  ᨳଓ <a href="YOUR_PRNS_CC_LINK">【prns.cc】</a> &emsp; ៸៸៸ <a href="YOUR_INFO_LINK">【info】</a>
+  ᨳଓ <a href="https://pronouns.cc/@aurae">【prns.cc】</a> &emsp; ៸៸៸ <a href="https://rentry.co/auraee">【info】</a>
 </p>
