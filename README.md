@@ -1,8 +1,20 @@
-<p align="center"><picture><img width="410" height="320" alt="1000086656" src="https://github.com/user-attachments/assets/ea6f8307-40fa-44ac-af1a-eb2a116c9ed6" />
-</picture> 
+<p align="center">
+  <picture>
+    <img width="410" height="320" alt="1000086656" src="https://github.com/user-attachments/assets/ea6f8307-40fa-44ac-af1a-eb2a116c9ed6" />
+  </picture>
+</p>
+
+<p align="left">
 
 ![Github Views](https://views.igorkowalczyk.dev/api/badge/YOUR-USERNAME?]&labelColor=FBD0D9&label=୨୧&color=E489B6) <img width="100" height="100" alt="Untitled design" src="https://github.com/user-attachments/assets/89c625ca-75df-45fb-9604-d69a8790dacb"/>
 
+</p>
+
+<details> <summary> (:̲̅:̲̅:̲̅[̲̅:♡:]̲̅:̲̅:̲̅:̲̅ )</summary>
+
+...
+
+</details>
 
 <p align="center">
   <a href="https://auraexrin.straw.page">
