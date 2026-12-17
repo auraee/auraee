@@ -15,7 +15,9 @@
     <summary><picture><img width="108" height="47" alt="1000093456" src="https://github.com/user-attachments/assets/6611c296-1b46-453d-9084-b0b07798e437" /></picture></summary>
   
   𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡\
-  tba
+  <sub>𝚌+𝚑 𝚏𝚛𝚎𝚎𝚕𝚢! &emsp;&emsp; 𝚝𝚘𝚘 𝚜𝚑𝚢 𝚝𝚘 𝚒𝚗𝚝 𝚋𝚞𝚝 𝚙𝚕𝚜 𝚍𝚘 𝚒𝚗𝚝!\
+  &emsp;&emsp; 𝙳𝙽𝙸 𝚜𝚑𝚒𝚙𝚜 𝚊𝚗𝚍 𝙳𝙽𝙸𝚄𝙸𝙳 𝚏𝚘𝚛 𝚛𝚙𝚜!\
+  𝙽𝚘𝚝 𝚊 𝚏𝚊𝚗 𝚘𝚏 𝚜𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝚛𝚙𝚜 𝚎𝚜𝚙𝚎𝚌𝚒𝚊𝚕𝚕𝚢 &emsp;&emsp; 𝙳𝙽𝙸 -𝟷𝟹 & 𝟷𝟾+</sub>
   
   </details>
 </div>
