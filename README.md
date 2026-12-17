@@ -14,10 +14,14 @@
   <details>
     <summary><picture><img width="108" height="47" alt="1000093456" src="https://github.com/user-attachments/assets/6611c296-1b46-453d-9084-b0b07798e437" /></picture></summary>
   
-  𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡\
+𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡\
   <sub>𝚌+𝚑 𝚏𝚛𝚎𝚎𝚕𝚢! &emsp;&emsp; 𝚝𝚘𝚘 𝚜𝚑𝚢 𝚝𝚘 𝚒𝚗𝚝 𝚋𝚞𝚝 𝚙𝚕𝚜 𝚍𝚘 𝚒𝚗𝚝!\
-  &emsp;&emsp; 𝙳𝙽𝙸 𝚜𝚑𝚒𝚙𝚜 𝚊𝚗𝚍 𝙳𝙽𝙸𝚄𝙸𝙳 𝚏𝚘𝚛 𝚛𝚙𝚜!\
+  &emsp;&emsp; 𝙳𝙽𝙸 𝚜𝚑𝚒𝚙𝚜&emsp;&emsp;&emsp;︵۶ৎ&emsp;  𝙳𝙽𝙸𝚄𝙸𝙳 𝚏𝚘𝚛 𝚛𝚙𝚜!\
   𝙽𝚘𝚝 𝚊 𝚏𝚊𝚗 𝚘𝚏 𝚜𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝚛𝚙𝚜 𝚎𝚜𝚙𝚎𝚌𝚒𝚊𝚕𝚕𝚢 &emsp;&emsp; 𝙳𝙽𝙸 -𝟷𝟹 & 𝟷𝟾+</sub>
+
+𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡\
+   <sub>𝚈𝚊𝚜𝚑𝚒𝚛𝚘 𝚗𝚎𝚗𝚎 𝚖𝚊𝚡𝚡𝚒𝚗𝚐 𝚋𝚝𝚠!!</sub>
+
   
   </details>
 </div>
@@ -41,5 +45,5 @@
 </p>
 
 <p align="center">
-  ꪮৎ <a href="https://pronouns.cc/@aurae">【prns.cc】</a> &emsp;&emsp; ៸៸៸ &emsp;<a href="https://rentry.co/auraee">【info】</a>
+ଘ꒰⑅ ´ ˘ ` ⑅ ꒱♡ &emsp;&emsp;<a href="https://pronouns.cc/@aurae">𐔌 ᴘʀɴꜱ.ᴄᴄ꒱</a>&emsp; .　 ۫ · &emsp;<a href="https://rentry.co/auraee">𐔌 ʀᴇɴᴛʀʏ꒱</a>
 </p>
