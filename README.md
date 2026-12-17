@@ -14,12 +14,14 @@
 
 TBA
 
+𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡
+
 </details>
 
 <p align="center">
   <a href="https://auraexrin.straw.page">
     <picture>
-      <img width="150" height="80" alt="1000086599" src="https://github.com/user-attachments/assets/4d512894-7f40-450d-b198-f2c458f153da" />
+      <img width="150" height="80" alt="1000086599" src="https://github.com/user-attachments/assets/4d512894-7f40-450d-b198-f2c458f153da"/>
     </picture>
   </a>
   <a href="https://rentry.co/cordamea">
@@ -35,5 +37,5 @@ TBA
 </p>
 
 <p align="center">
-  ᨳଓ <a href="https://pronouns.cc/@aurae">【prns.cc】</a> &emsp; ៸៸៸ <a href="https://rentry.co/auraee">【info】</a>
+  ꪮৎ <a href="https://pronouns.cc/@aurae">【prns.cc】</a> &emsp;&emsp; ៸៸៸ &emsp;<a href="https://rentry.co/auraee">【info】</a>
 </p>
