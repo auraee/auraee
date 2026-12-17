@@ -45,5 +45,5 @@
 </p>
 
 <p align="center">
-ଘ꒰⑅ ´ ˘ ` ⑅ ꒱♡ &emsp;&emsp;<a href="https://pronouns.cc/@aurae">𐔌 ᴘʀɴꜱ.ᴄᴄ꒱</a>&emsp; .　 ۫ · &emsp;<a href="https://rentry.co/auraee">𐔌 ʀᴇɴᴛʀʏ꒱</a>
+ଘ꒰⑅ ´ ˘ ` ⑅ ꒱♡<a href="https://pronouns.cc/@aurae">𐔌 ᴘʀɴꜱ.ᴄᴄ꒱</a>‎ ‎ ‎ ‎  ୨୧‎ ‎ <a href="https://rentry.co/auraee">𐔌 ʀᴇɴᴛʀʏ꒱</a>
 </p>
