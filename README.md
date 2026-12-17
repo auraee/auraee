@@ -10,13 +10,15 @@
 
 </p>
 
-<details> <summary> <picture><img width="108" height="47" alt="1000093456" src="https://github.com/user-attachments/assets/6611c296-1b46-453d-9084-b0b07798e437" /></summary></picture>
-
-TBA
-
-𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡
-
-</details>
+<div align="center">
+  <details>
+    <summary><picture><img width="108" height="47" alt="1000093456" src="https://github.com/user-attachments/assets/6611c296-1b46-453d-9084-b0b07798e437" /></picture></summary>
+  
+  𓎢𓎠𓎟𓎠𓎟𓎠𓎟𓎠𓎡\
+  tba
+  
+  </details>
+</div>
 
 <p align="center">
   <a href="https://auraexrin.straw.page">
